@@ -578,4 +578,4 @@ https://www.linkedin.com/in/vishist-basnet-36a735323/
 
 This project is developed as a restaurant digital-menu application.
 
-© Meal & Deal
+© Meal Deal
